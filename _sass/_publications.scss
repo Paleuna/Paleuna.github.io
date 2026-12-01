@@ -71,6 +71,14 @@
         font-weight: bold;
       }
 
+      .publication-highlight {
+        color: v.$red-color-dark;
+      }
+
+      html[data-theme="dark"] & .publication-highlight {
+        color: #ff8a80;
+      }
+
       .author {
         a {
           border-bottom: 1px dashed var(--global-theme-color);

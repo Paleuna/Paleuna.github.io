@@ -331,6 +331,7 @@ filtered_bibtex_keywords:
     eprint,
     google_scholar_id,
     hal,
+    highlight,
     html,
     inspirehep_id,
     pdf,
