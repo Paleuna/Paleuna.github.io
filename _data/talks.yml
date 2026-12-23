@@ -12,6 +12,13 @@
 #   video: "https://example.org/recording"   # optional
 #   event_url: "https://example.org/event"   # optional
 
+- title: "Adaptive Problem Solving"
+  date: 2026-12-23
+  event: "Center of Excellence in Computational Cognition Winter Special Seminar"
+  type: "Mini-lecture (seminar organizer)"
+  location: "Atlanta, GA"
+  description: "How do people decide how to solve a problem? Even when pursuing the same goal, humans can adopt remarkably different strategies depending on their knowledge, cognitive resources, and the structure of their environment. In this lecture, I trace the development of problem-solving research from classical accounts of insight and heuristic search to contemporary computational theories of adaptive cognition. Through a series of behavioral experiments, I examine how people discover new strategies, distribute cognitive work between themselves and their environment, and decide which possibilities are worth exploring. Drawing on resource rationality and metareasoning, I then discuss whether these seemingly diverse behaviors can be understood through a common computational principle, and how studying strategy adaptation in both humans and AI agents might advance our understanding of intelligent behavior."
+  
 - title: "Mechanistic Interpretability Needs a Logic ofInference"
   date: 2026-12-12
   event: "NeurIPS 2026 Workshop on Interpretability for Discovery"

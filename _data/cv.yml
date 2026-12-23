@@ -68,7 +68,7 @@ cv:
         end_date: "2024-12"
         highlights:
           - Continual pretraining and SFT of GLM-4 (130B & 32B)
-          - Distributed cluster training (40+ GPUs)
+          - Distributed cluster training (50~ GPUs)
           - Training data mixture and evaluation design    
           
 
